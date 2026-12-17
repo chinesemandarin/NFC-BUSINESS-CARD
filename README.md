@@ -5,7 +5,7 @@ A NFC card in KiCad.
 ![Schematic](IMG_0169.jpeg)
 
 ## PCB
-![PCB](images/pcb_3d.png)
+![PCB](img_0170.jpeg)
 
 ## PCB Layout
 ![PCB Layout](images/pcb.png)
